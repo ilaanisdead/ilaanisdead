@@ -55,7 +55,7 @@ An educational website that introduces strategies and techniques for the board g
 #### 🗳️ Online Voting Application
 A web-based voting application built with PHP, jQuery, and AJAX.
 
-- **Source code:** [Add GitHub repository link]
+- **Source code:** https://github.com/ilaanisdead/VotingWebsite
 - **Technologies:** PHP, jQuery, AJAX, JavaScript.
 
 ### 🎓 Education
